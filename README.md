@@ -1,6 +1,8 @@
 # Cloud Run Template Microservice
 
-A template repository for a Cloud Run microservice, written in Node.js. 
+A template repository for a Cloud Run microservice, written in Node.js.
+
+Based on Google's Cloud Run microservice template for Node.js, used under the Apache 2.0 license (see [LICENSE](LICENSE)).
 
 [![Run on Google Cloud](https://deploy.cloud.run/button.svg)](https://deploy.cloud.run)
 
